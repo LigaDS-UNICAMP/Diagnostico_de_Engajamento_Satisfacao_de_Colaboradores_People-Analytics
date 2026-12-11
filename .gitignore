@@ -1,1 +1,19 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
 
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints do Jupyter Notebook
+.ipynb_checkpoints/
+
+# Configurações de IDE e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
